@@ -626,6 +626,7 @@ Generates both `dist/TikiRehearsalLoungeSetup-v1.0.8.exe` and `dist/TikiRehearsa
 ### ⚖️ 4. Software License & Commercial Inquiries
 * **Non-Commercial Use (Free, Source-Available)**: Tiki Rehearsal Lounge is licensed under the **[PolyForm Noncommercial License 1.0.0](LICENSE)**.
 * **Commercial Licensing Inquiries**: Commercial use (vocal academies, studios, paid workshops) requires a commercial license. Inquiries: **[todd.0042.git@gmail.com](mailto:todd.0042.git@gmail.com)**.
+* **Media License**: the images, artwork and audio made for this project (paths listed in [LICENSE-MEDIA](LICENSE-MEDIA)) are © Todd0042 under **[CC BY-NC 4.0](LICENSE-MEDIA)**: free to share and adapt with credit for non-commercial purposes; commercial use requires permission.
 * **Third-Party Open-Source Attributions**: FFmpeg, MPV, `yt-dlp`, NumPy, SciPy, Pillow, `llama.cpp`, `whisper.cpp`, and Python runtime licenses are preserved and respected.
 
 ---
