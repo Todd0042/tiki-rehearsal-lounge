@@ -9,7 +9,7 @@
 # 🌺 Tiki Rehearsal Lounge (Vocal Coach & Studio)
 
 [![Version](https://img.shields.io/badge/Version-1.0.8-ff007f.svg)](https://github.com/Todd0042/tiki-rehearsal-lounge/releases)
-[![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-00f0ff.svg)](LICENSE)
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-00f0ff.svg)](LICENSE)
 [![Platform: Linux & Windows](https://img.shields.io/badge/Platform-Linux%20(AppImage)%20%7C%20Windows-orange.svg)](https://github.com/Todd0042/tiki-rehearsal-lounge/releases)
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10%2B-39ff14.svg)]()
 [![Tests: 60 Passed](https://img.shields.io/badge/Tests-60%20Passing-brightgreen.svg)]()
@@ -624,14 +624,14 @@ Generates both `dist/TikiRehearsalLoungeSetup-v1.0.8.exe` and `dist/TikiRehearsa
 * Contains **zero analytics trackers, zero telemetry, zero advertisements, and zero mandatory cloud accounts**. Your vocal calibration profile, recordings, and rehearsal scores remain exclusively on your local machine.
 
 ### ⚖️ 4. Software License & Commercial Inquiries
-* **Non-Commercial Use (Free & Open Source)**: Tiki Rehearsal Lounge is licensed under the **[PolyForm Noncommercial License 1.0.0](LICENSE)**.
+* **Non-Commercial Use (Free, Source-Available)**: Tiki Rehearsal Lounge is licensed under the **[PolyForm Noncommercial License 1.0.0](LICENSE)**.
 * **Commercial Licensing Inquiries**: Commercial use (vocal academies, studios, paid workshops) requires a commercial license. Inquiries: **[todd.0042.git@gmail.com](mailto:todd.0042.git@gmail.com)**.
 * **Third-Party Open-Source Attributions**: FFmpeg, MPV, `yt-dlp`, NumPy, SciPy, Pillow, `llama.cpp`, `whisper.cpp`, and Python runtime licenses are preserved and respected.
 
 ---
 
 <p align="center">
-  If you enjoy rehearsing with Tiki Rehearsal Lounge, consider supporting open-source development:<br/><br/>
+  If you enjoy rehearsing with Tiki Rehearsal Lounge, consider supporting its development:<br/><br/>
   <a href="https://ko-fi.com/todd0042" target="_blank">
     <img src="https://img.shields.io/badge/☕_Support_Tiki_Projects_on_Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi">
   </a>
